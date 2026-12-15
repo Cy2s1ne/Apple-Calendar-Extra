@@ -18,22 +18,7 @@
 
 ## 订阅地址
 
-启用 GitHub Pages 后，订阅地址为：
-
 `https://cy2s1ne.github.io/Apple-Calendar-Extra/holidays.ics`
-
-## 开启 GitHub Pages
-
-本仓库已经包含 `holidays.ics`，只需开启 Pages：
-
-1. 进入仓库 **Settings → Pages**。
-2. Source 选择 `Deploy from a branch`，Branch 选择 `main`，目录选择 `/ (root)`，点击 **Save**。
-3. 等待 1–2 分钟，访问上面的订阅地址确认能下载到 `.ics` 文件。
-
-> 如果你 fork 了本仓库，请把订阅地址中的用户名和仓库名换成你自己的。
->
-> GitHub Pages 会以 `text/calendar` 类型提供 `.ics` 文件，Apple 日历可正常订阅。  
-> 也可以使用 `https://raw.githubusercontent.com/Cy2s1ne/Apple-Calendar-Extra/main/holidays.ics`，但 raw 返回的是 `text/plain`，部分 iOS 版本可能无法识别，优先用 Pages 地址。
 
 ## 在 Apple 日历中订阅
 
